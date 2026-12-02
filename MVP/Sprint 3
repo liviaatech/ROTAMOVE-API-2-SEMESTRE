@@ -29,9 +29,13 @@
 > Descrever de forma clara qual é o propósito do MVP:  
  
 - Qual problema resolve?
-  
+  Quatro análises da Sprint 3 e 2 que estavam em atraso foram solucionadas:
+  - Como gestores de segurança viária, visualizamos os pontos de parada/descanso e a distância entre esses pontos e os locais dos sinistros envolvendo veículos pesados, dessa forma analisando possíveis relações entre as paradas e a ocorrência de sinistros.
+  - Como usuário do dashboard, utilizamos filtros por tipos de veículo, região, ano e gravidade do sinistro, para realizar análises específicas dos dados.
+  - Como analista de segurança viária, comparamos os indicadores de sinistralidade entre regiões brasileiras, dessa forma identificamos diferenças e padrões regionais.
+  - Como analista de segurança viária, visualizamos os dados de motociclistas entre as vítimas dos sinistros envolvendo veículos pesados, dessa forma analisando o impacto desses sinistros sobre esse grupo.
 - Qual hipótese será validada?
- 
+  
 - Qual valor será entregue ao usuário final?
   
 ---
