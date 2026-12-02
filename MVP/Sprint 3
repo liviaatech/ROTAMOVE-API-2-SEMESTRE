@@ -25,14 +25,26 @@
 
 # 📌 MVP - [Uma Análise Integrada de Segurança Viária no Brasil: Sinistros com veículos Pesados em Autoestradas]
 
-## 🎯 Objetivo do MVP
-> Descrever de forma clara qual é o propósito do MVP:  
+## 🎯 Objetivo do MVP:
+
+ Evidenciar e concluir o processo relativo ao Projeto Integrador, em parceria com o Observatório Nacional de Segurança Viária (ONSV), buscando finalizar a Sprint III em conformidade com às soluções das perguntas feitas pelos clientes, de maneira mais simplista possível.
  
 - Qual problema resolve?
-  Tivemos dificuldades na inserção dos dados da PRF no Google Colab, pois os códigos apresentaram erros durante a execução.
+
+ Solucionar as cinco dúvidas propostas pelo observatório:
+1. Qual é a taxa de mortes por 100 mmil habitantes nos estados brasileiros?
+2. Existe correlação entre o crescimento de frota de veículos pesados e aumento dos sinistros fatais?
+3. Quais estados tem a maior taxa de letalidade envolvendo veículos pesados?
+4. Como os indicadores de segurança viária evoluíram entre 2015 e 2025?
+5. Há variação significativa nos sinistros envolvendo veículos pesados por região do país?
+ Portanto, esse MVP tem como foco conectar os resultados das demais sprints enquanto conclui o raciocínio de todo o projeto.
+
 - Qual hipótese será validada?
+
    A observação e consequentemente, a compreensão dos dados obtidos para a fundamentação de tomada de decisões coerentes.
+
 - Qual valor será entregue ao usuário final?
+
    O entendimento e visualização claros que, inevitavelmente, edificam um caminho mais sólido e assertivo para a conclusão de racícionio.
 ---
 
@@ -49,13 +61,6 @@ Com base nas análises realizadas, o estudo concentrou-se na comparação dos in
 ---
 
 ## 👥 Personas / Usuários-Alvo
-
-
-
-## 📊 Critérios de Aceitação
-
----
-
----
-
-## 🚀 Próximos Passos
+- Gestor de Segurança Viária
+- Usuário de Dshboard
+-Analista de Segurança Viária
