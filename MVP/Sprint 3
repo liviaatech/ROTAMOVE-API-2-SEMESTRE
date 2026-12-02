@@ -53,8 +53,11 @@
  Com todas as informações obtidas até o momento final, foi desenvolvido a ferramenta pedida em Power Bi, com dashboards interativos que possibilitam a visualização das perguntas, enquanto são capazes de também respondê-las.
 
 - Funcionalidades principais incluídas:  
+
  Criação de dashboards para melhor observação no Power BI, identificar produtos e suas quantidades em gráficos no collab e dados em Python.
+
 - Escopo reduzido: (somente o essencial para validar a ideia)
+
 Com base nas análises realizadas, o estudo concentrou-se na comparação dos indicadores de sinistralidade entre as regiões brasileiras, bem como na análise da participação de motociclistas entre as vítimas de sinistros envolvendo veículos pesados.
 
 
