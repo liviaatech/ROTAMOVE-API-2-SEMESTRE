@@ -50,7 +50,7 @@
 
 ## 📝 Descrição da Solução
 
-> Breve explicação do que será desenvolvido e entregue nesta etapa:
+ Com todas as informações obtidas até o momento final, foi desenvolvido a ferramenta pedida em Power Bi, com dashboards interativos que possibilitam a visualização das perguntas, enquanto são capazes de também respondê-las.
 
 - Funcionalidades principais incluídas:  
  Criação de dashboards para melhor observação no Power BI, identificar produtos e suas quantidades em gráficos no collab e dados em Python.
