@@ -16,6 +16,9 @@
   [https://youtube.com/@rotamovelog?si=5ee33CYxS7QCD5kA]
   # Solução Final da API
   [ https://youtu.be/8N4-QjoqJpo?si=zzT58jLa1YwgbPcy]
+
+  # Apresentação Utilizada na Feira de Soluções
+  [ https://canva.link/ifetpnqf6u4vi8t ]
   
 # Projeto :sparkles:
 Desenvolver um dashboard interativo para analisar a sinistralidade no trânsito brasileiro, com foco em veículos pesados, permitindo a visualização e comparação de indicadores de segurança viária.
